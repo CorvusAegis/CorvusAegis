@@ -1,16 +1,27 @@
-## Hi there 👋
+<!-- Profile README — edit the text below directly. Artwork is stored locally under assets/. -->
+<p align="center">
+  <img src="./assets/banner.png" width="100%" alt="Halberg — CorvusAegis. Personal projects and digital craft. Software, design and automation. A raven against a dark, smoky background.">
+</p>
 
-<!--
-**CorvusAegis/CorvusAegis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## A digital workshop.
 
-Here are some ideas to get you started:
+I explore ideas through personal software projects, interface design and automation — refining tools, workflows and systems along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+<p align="center">
+  <img src="./assets/projects/raisa-companion.png" width="49%" alt="Raisa Companion — A companion concept for contextual tools and game workflows.">
+  <img src="./assets/projects/raisa-ui.png" width="49%" alt="Raisa UI — An exploration of cohesive, customizable game interfaces.">
+</p>
+
+## What I’m exploring
+
+I’m interested in the intersection of software, interface design and automation.
+
+Most of my projects start with something I want to improve — a game interface, a repetitive workflow, or a tool that could work a little better.
+
+---
+
+<sub>CorvusAegis · Personal project space</sub>
+
+<!-- Maintenance: replace the PNGs at their existing paths when updating the Figma design. Keep the card alt text synchronized with the artwork. Do not add links to private repositories or private project documentation. The avatar asset is supplied for manual upload through GitHub profile settings. -->

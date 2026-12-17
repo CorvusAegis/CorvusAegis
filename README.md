@@ -9,7 +9,7 @@ synchronized with the Figma source. Do not link or disclose private project repo
 </p>
 
 <p align="left">
-  <img src="./assets/sections/workshop-illustrated.svg" width="100%" alt="A digital workshop. I explore ideas through personal software projects, interface design and automation — refining tools, workflows and systems along the way.">
+  <img src="./assets/sections/workshop.svg" width="100%" alt="A digital workshop. I explore ideas through personal software projects, interface design and automation — refining tools, workflows and systems along the way.">
 </p>
 
 <p align="left">

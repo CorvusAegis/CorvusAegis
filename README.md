@@ -9,7 +9,7 @@ synchronized with the Figma source. Do not link or disclose private project repo
 </p>
 
 <p align="left">
-  <img src="./assets/sections/about.svg" width="100%" alt="A digital workshop. I explore ideas through personal software projects, interface design and automation — refining tools, workflows and systems along the way.">
+  <img src="./assets/sections/workshop-illustrated.svg" width="100%" alt="A digital workshop. I explore ideas through personal software projects, interface design and automation — refining tools, workflows and systems along the way.">
 </p>
 
 <p align="left">
@@ -22,7 +22,7 @@ synchronized with the Figma source. Do not link or disclose private project repo
 </p>
 
 <p align="left">
-  <img src="./assets/sections/exploring.svg" width="100%" alt="02 — What I’m exploring. I’m interested in the intersection of software, interface design and automation. Most of my projects start with something I want to improve — a game interface, a repetitive workflow, or a tool that could work a little better.">
+  <img src="./assets/sections/exploring-illustrated.svg" width="100%" alt="02 — What I’m exploring. I’m interested in the intersection of software, interface design and automation. Most of my projects start with something I want to improve — a game interface, a repetitive workflow, or a tool that could work a little better.">
 </p>
 
 <hr>
